@@ -24,5 +24,5 @@ Pod::Spec.new do |s|
   s.dependency "React-Core"
   s.dependency "MapConductorReactNativeCore"
   s.dependency "MapConductorReactMarkerClustering"
-  s.dependency "MapConductorForArcGIS", "~> 1.4"
+  s.dependency "MapConductorForArcGIS", "~> 1.5"
 end
